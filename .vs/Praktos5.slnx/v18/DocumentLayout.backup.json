@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Andre\\source\\repos\\Praktos5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{380335C5-2BBB-4107-935E-8FC04C5E5D52}|Praktos5\\Praktos5.csproj|C:\\Users\\Andre\\source\\repos\\Praktos5\\praktos5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{380335C5-2BBB-4107-935E-8FC04C5E5D52}|Praktos5\\Praktos5.csproj|solutionrelative:praktos5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\Praktos5\\Praktos5\\Program.cs",
+              "RelativeDocumentMoniker": "Praktos5\\Program.cs",
+              "ToolTip": "C:\\Users\\Andre\\source\\repos\\Praktos5\\Praktos5\\Program.cs",
+              "RelativeToolTip": "Praktos5\\Program.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAmwKkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T14:14:55.115Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
